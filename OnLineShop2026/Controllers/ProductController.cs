@@ -20,25 +20,5 @@ namespace OnLineShop2026.Controllers
             if (product == null) return null;
             return View(product);
         }
-
-        //public IActionResult Index()
-        //{
-        //    Product pie = new Product("Пирожок", "с котятами", 50);
-        //    ViewData["pie"] = pie;
-        //    return View();
-        //}
-
-        //public IActionResult Index()
-        //{
-        //    Product pie = new Product("Пирожок", "с котятами", 50);
-        //    ViewBag.Pie = pie;
-        //    return View();
-        //}
-
-        //public string Index()
-        //{
-        //    Product pie = new Product("Пирожок", "с котятами", 50);
-        //    return pie.ToString();
-        //}
     }
 }
