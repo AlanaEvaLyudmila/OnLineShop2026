@@ -14,7 +14,7 @@ namespace OnLineShop2026.Models
             Id = Guid.NewGuid();
             FullName = fullName;
             Email = email;
-            AvatarPath = avatarPath ?? "/images/default-avatar.png";
+            AvatarPath = avatarPath ?? "/images/default.png";
         }
     }
 }

@@ -1,0 +1,19 @@
+﻿@model OnLineShop2026.Models.User
+@{
+    ViewData["Title"] = "Профиль пользователя";
+}
+
+<h2 class="mb-4">Профиль пользователя</h2>
+
+<div class="card" style="width: 18rem;">
+    <img src="@Model.AvatarPath"
+         class="card-img-top"
+         alt="Avatar"
+         onerror="this.onerror=null; this.src='/images/default-avatar.png';" />
+    <div class="card-body">
+        <h5 class="card-title">@Model.FullName</h5>
+        <p class="card-text"><strong>Email:</strong> @Model.Email</p>
+        <p class="card-text"><small class="text-muted">ID: @Model.Id</small></p>
+        <a href="/" class="btn btn-primary">На главную</a>
+    </div>
+</div>
